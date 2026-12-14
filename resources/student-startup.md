@@ -67,6 +67,19 @@ Microsoft program offering eligible startups access to Azure, AI, developer tool
 - **Official link:** https://www.microsoft.com/startups
 - **Last verified:** 2026-08-18
 
+### Creditable Builder Program
+
+Founders can apply with an idea, app, skill or deck, alone or with peers.
+
+- **Offer:** A funded $200/month AI plan, a private builder network and help applying for eligible credits for selected partners
+- **Type:** 🚀 Startup
+- **Card required:** No to apply
+- **Commercial use:** Subject to the signed agreement and provider terms
+- **Official link:** https://creditable.vc/apply
+- **Docs / pricing:** https://creditable.vc/builder-partnership
+- **Last verified:** 2026-12-13
+- **Notes:** Free application. Support requires a separate 7% equity agreement. No cash award or guaranteed provider credits. Duration is not published.
+
 ## General Cloud Credits
 
 ### Google Cloud Free Program
