@@ -160,6 +160,21 @@ Application monitoring and error tracking for frontend, backend, and mobile appl
 - **Pricing:** https://sentry.io/pricing/
 - **Last verified:** 2026-08-18
 
+## CI/CD
+
+### Zipline
+
+Hosted Linux runners for GitHub Actions, from 2 to 64 vCPU.
+
+- **Offer:** 12,000 vCPU-minutes every month, on any runner size (6,000 minutes on 2 vCPU)
+- **Type:** 🆓 Free Tier
+- **Card required:** No
+- **Commercial use:** Allowed
+- **Official link:** https://zipline.fast
+- **Docs / pricing:** https://zipline.fast/pricing
+- **Last verified:** 2026-12-31
+- **Notes:** Linux x86-64 jobs only. When the free minutes run out, jobs wait until a card is added; usage above them costs $0.001 per vCPU-minute.
+
 ## Candidates for future verification
 
 Potential additions for later batches include Firebase, Appwrite Cloud, Convex, Deno Deploy, Fly.io, Railway, Turso, CockroachDB, PlanetScale, Aiven, DigitalOcean developer/startup programs, and additional Cloudflare products such as R2 and D1.
